@@ -115,7 +115,7 @@ When the theme starts or boots, Omarchy automatically plays the matching **start
 | <img src="backgrounds/1-spider-man-live.jpg" width="260" alt="Spider-Man Live 3D" /> | `1-spider-man-live.jpg` | `1920x1080` + 20 fps Intro (454 KB) & Loop (1.1 MB) | **Default (Animated):** 3D Spider-Man with glowing cyan eyes, continuous motion, and drifting embers |
 | <img src="backgrounds/2-crimson-rain-3d.jpg" width="260" alt="Crimson Rain 3D" /> | `2-crimson-rain-3d.jpg` | `1920x1080` + 20 fps Intro (461 KB) & Loop (945 KB) | **Animated:** Dark-and-light backlit crimson 3D Spider-Man in rain with red lightning flashes |
 | <img src="backgrounds/3-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `3-emblem-3d-light.jpg` | `JPG · 2560x1440` | Sculpted 3D metallic crimson spider emblem with glowing light core and deep cast shadows |
-| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `3840x2160` + 20 fps Intro (408 KB) & Loop (652 KB) | **Animated:** 4K 3D CGI Classic Spider-Man with wind-rippling spider webs and drifting rooftop embers |
+| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `3840x2160` + 20 fps Intro (597 KB) & Loop (914 KB) | **Animated:** 4K 3D CGI Classic Spider-Man shooting a 3D web from his wrist straight onto the screen, plus wind-rippling rooftop webs and drifting embers |
 
 ---
 
