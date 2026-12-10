@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Omarchy-Theme-f23d4c?style=for-the-badge" alt="Omarchy Theme" />
   <img src="https://img.shields.io/badge/Mode-Dark-0d111a?style=for-the-badge" alt="Dark Mode" />
   <img src="https://img.shields.io/badge/Contrast-WCAG%20AAA-3cd18a?style=for-the-badge" alt="WCAG AAA Contrast" />
-  <img src="https://img.shields.io/badge/Wallpapers-4%20(QHD%20%2F%204K)-4d94ff?style=for-the-badge" alt="4 Wallpapers" />
+  <img src="https://img.shields.io/badge/Wallpapers-2%20Live%20MP4%20%2B%202%203D%20Stills-4d94ff?style=for-the-badge" alt="Live Animated Wallpapers" />
 </p>
 
 A high-contrast, dark-and-light **3D Spider-Man** theme crafted for [Omarchy](https://omarchy.org). Built around deep midnight-slate shadows, crisp moonlit typography, bold Spider-Man crimson accents, electric cobalt blues, and a curated collection of 3D wallpapers.
@@ -22,7 +22,8 @@ A high-contrast, dark-and-light **3D Spider-Man** theme crafted for [Omarchy](ht
 - **Dramatic Dark/Light Contrast** — Deep midnight-navy backgrounds (`#0d111a`) keep focus sharp while moonlit foreground text (`#e6edf7`) delivers over **16:1** contrast for effortless long-session readability.
 - **Iconic Spider-Man Palette** — Vivid crimson accents (`#f23d4c`) and electric cobalt blues (`#4d94ff`) paired with luminous cyan, gold, emerald, and Spider-Verse violet syntax highlights.
 - **Full Omarchy Integration** — Automatically themes Hyprland borders, the top bar and shell, terminals (Alacritty, Ghostty, Kitty, Foot), Neovim, VS Code, `btop`, boot splash, lock/login screen, and keyboard backlight via Omarchy's template system.
-- **4 Curated 3D Wallpapers** — High-resolution QHD & 4K 3D Spider-Man renders (no watermarks, all landscape `>= 1920x1080`).
+- **Live Animated 3D Default** — Starts automatically with a seamless 1080p 30fps live video loop (`1-spider-man-live.mp4`) powered by Omarchy's native wallpaper engine (`owe`), keeping Spider-Man continuously moving on your desktop.
+- **4 Curated 3D Wallpapers** — 2 seamless live animated `.mp4` loops plus 2 high-resolution QHD & 4K 3D Spider-Man stills (no watermarks, all landscape `>= 1920x1080`).
 - **Safe & Lightweight** — Ships only `colors.toml`, wallpapers, preview, and documentation—zero executable scripts or overrides.
 
 ---
@@ -107,12 +108,14 @@ All colors are defined in [`colors.toml`](colors.toml) and validated with `omarc
 
 ## Wallpaper Gallery
 
-| Preview | File | Resolution | Style |
+When the theme starts, it automatically opens with **`1-spider-man-live.mp4`** so Spider-Man is immediately animated on your desktop via Omarchy Wallpaper Engine (`owe`).
+
+| Preview | File | Format / Resolution | Style |
 | :---: | :--- | :--- | :--- |
-| <img src="backgrounds/1-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `1-emblem-3d-light.jpg` | `2560x1440` | Sculpted 3D metallic crimson spider emblem with glowing light core and deep cast shadows *(default)* |
-| <img src="backgrounds/2-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `2-rooftop-3d.jpg` | `3840x2160` | 4K 3D CGI Classic Spider-Man crouched amid volumetric light beams |
-| <img src="backgrounds/3-night-leap-3d.jpg" width="260" alt="Night Leap 3D" /> | `3-night-leap-3d.jpg` | `3729x1741` | High-gloss 3D CGI Spider-Man leaping forward in neon night rim-lighting |
-| <img src="backgrounds/4-leap-of-faith-3d.jpg" width="260" alt="Leap of Faith 3D" /> | `4-leap-of-faith-3d.jpg` | `3840x2160` | 4K Spider-Verse 3D forced-perspective dive above a glowing metropolis |
+| *Live MP4 Loop* | `1-spider-man-live.mp4` | `MP4 · 1920x1080 · 30fps` | **Default (Live):** Seamless 3D Spider-Man loop with glowing cyan eyes, continuous motion, and drifting embers |
+| *Live MP4 Loop* | `2-crimson-rain-3d.mp4` | `MP4 · 1920x1080 · 30fps` | **Live:** Dark-and-light backlit crimson 3D Spider-Man in rain with red lightning flashes |
+| <img src="backgrounds/3-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `3-emblem-3d-light.jpg` | `JPG · 2560x1440` | Sculpted 3D metallic crimson spider emblem with glowing light core and deep cast shadows |
+| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `JPG · 3840x2160` | 4K 3D CGI Classic Spider-Man crouched amid volumetric light beams |
 
 ---
 
@@ -121,10 +124,10 @@ All colors are defined in [`colors.toml`](colors.toml) and validated with `omarc
 ```text
 omarchy-spider-verse-theme/
 ├── backgrounds/
-│   ├── 1-emblem-3d-light.jpg
-│   ├── 2-rooftop-3d.jpg
-│   ├── 3-night-leap-3d.jpg
-│   └── 4-leap-of-faith-3d.jpg
+│   ├── 1-spider-man-live.mp4
+│   ├── 2-crimson-rain-3d.mp4
+│   ├── 3-emblem-3d-light.jpg
+│   └── 4-rooftop-3d.jpg
 ├── colors.toml
 ├── preview.png
 └── README.md
