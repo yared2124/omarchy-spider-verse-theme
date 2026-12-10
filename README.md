@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Omarchy-Theme-f23d4c?style=for-the-badge" alt="Omarchy Theme" />
   <img src="https://img.shields.io/badge/Mode-Dark-0d111a?style=for-the-badge" alt="Dark Mode" />
   <img src="https://img.shields.io/badge/Contrast-WCAG%20AAA-3cd18a?style=for-the-badge" alt="WCAG AAA Contrast" />
-  <img src="https://img.shields.io/badge/Wallpapers-2%20Animated%20(Intros%20%2B%20Loops)%20%2B%202%20Stills-4d94ff?style=for-the-badge" alt="Battery-Friendly Animated Wallpapers" />
+  <img src="https://img.shields.io/badge/Wallpapers-3%20Animated%20(Intros%20%2B%20Loops)%20%2B%201%20Still-4d94ff?style=for-the-badge" alt="Battery-Friendly Animated Wallpapers" />
 </p>
 
 A high-contrast, dark-and-light **3D Spider-Man** theme crafted for [Omarchy](https://omarchy.org). Built around deep midnight-slate shadows, crisp moonlit typography, bold Spider-Man crimson accents, electric cobalt blues, and a curated collection of 3D wallpapers.
@@ -23,7 +23,7 @@ A high-contrast, dark-and-light **3D Spider-Man** theme crafted for [Omarchy](ht
 - **Iconic Spider-Man Palette** — Vivid crimson accents (`#f23d4c`) and electric cobalt blues (`#4d94ff`) paired with luminous cyan, gold, emerald, and Spider-Verse violet syntax highlights.
 - **Full Omarchy Integration** — Automatically themes Hyprland borders, the top bar and shell, terminals (Alacritty, Ghostty, Kitty, Foot), Neovim, VS Code, `btop`, boot splash, lock/login screen, and keyboard backlight via Omarchy's template system.
 - **Battery-Friendly 3D Animation (`0%` Idle CPU)** — Uses Omarchy's native `still` + `intros/` + `loops/` architecture (`owe`): Spider-Man animates automatically every time the theme starts or boots (`intros/*.mp4`), loops smoothly on an empty desktop (`loops/*.mp4`, lightweight 20 fps H.264 Main for VA-API hardware decode), and immediately parks to the exact matching still frame (`0.0%` CPU) while you work in windows.
-- **4 Curated 3D Wallpapers** — 2 animated 3D scenes (with tiny ~450 KB intros & ~1 MB loops) plus 2 high-resolution QHD & 4K 3D Spider-Man stills (no watermarks, all landscape `>= 1920x1080`).
+- **4 Curated 3D Wallpapers** — 3 animated 3D scenes (with tiny ~400–460 KB intros & ~650 KB–1.1 MB loops, including wind-rippling spider webs on the rooftop scene) plus a QHD sculpted 3D metallic emblem still (no watermarks, all landscape `>= 1920x1080`).
 - **Safe & Lightweight** — Ships only `colors.toml`, wallpapers, preview, and documentation—zero executable scripts or overrides.
 
 ---
@@ -115,7 +115,7 @@ When the theme starts or boots, Omarchy automatically plays the matching **start
 | <img src="backgrounds/1-spider-man-live.jpg" width="260" alt="Spider-Man Live 3D" /> | `1-spider-man-live.jpg` | `1920x1080` + 20 fps Intro (454 KB) & Loop (1.1 MB) | **Default (Animated):** 3D Spider-Man with glowing cyan eyes, continuous motion, and drifting embers |
 | <img src="backgrounds/2-crimson-rain-3d.jpg" width="260" alt="Crimson Rain 3D" /> | `2-crimson-rain-3d.jpg` | `1920x1080` + 20 fps Intro (461 KB) & Loop (945 KB) | **Animated:** Dark-and-light backlit crimson 3D Spider-Man in rain with red lightning flashes |
 | <img src="backgrounds/3-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `3-emblem-3d-light.jpg` | `JPG · 2560x1440` | Sculpted 3D metallic crimson spider emblem with glowing light core and deep cast shadows |
-| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `JPG · 3840x2160` | 4K 3D CGI Classic Spider-Man crouched amid volumetric light beams |
+| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `3840x2160` + 20 fps Intro (408 KB) & Loop (652 KB) | **Animated:** 4K 3D CGI Classic Spider-Man with wind-rippling spider webs and drifting rooftop embers |
 
 ---
 
@@ -126,10 +126,12 @@ omarchy-spider-verse-theme/
 ├── backgrounds/
 │   ├── intros/
 │   │   ├── 1-spider-man-live.mp4
-│   │   └── 2-crimson-rain-3d.mp4
+│   │   ├── 2-crimson-rain-3d.mp4
+│   │   └── 4-rooftop-3d.mp4
 │   ├── loops/
 │   │   ├── 1-spider-man-live.mp4
-│   │   └── 2-crimson-rain-3d.mp4
+│   │   ├── 2-crimson-rain-3d.mp4
+│   │   └── 4-rooftop-3d.mp4
 │   ├── 1-spider-man-live.jpg
 │   ├── 2-crimson-rain-3d.jpg
 │   ├── 3-emblem-3d-light.jpg
