@@ -112,10 +112,10 @@ When the theme starts or boots, Omarchy automatically plays the matching **start
 
 | Preview | File | Resolution / Media | Style |
 | :---: | :--- | :--- | :--- |
-| <img src="backgrounds/1-spider-man-live.jpg" width="260" alt="Spider-Man Live 3D" /> | `1-spider-man-live.jpg` | `1920x1080` + 20 fps Intro (454 KB) & Loop (1.1 MB) | **Default (Animated):** 3D Spider-Man with glowing cyan eyes, continuous motion, and drifting embers |
-| <img src="backgrounds/2-crimson-rain-3d.jpg" width="260" alt="Crimson Rain 3D" /> | `2-crimson-rain-3d.jpg` | `1920x1080` + 20 fps Intro (461 KB) & Loop (945 KB) | **Animated:** Dark-and-light backlit crimson 3D Spider-Man in rain with red lightning flashes |
-| <img src="backgrounds/3-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `3-emblem-3d-light.jpg` | `2560x1440` + 20 fps Intro (555 KB) & Loop (933 KB) | **Animated:** Sculpted 3D metallic crimson spider emblem with behind-the-emblem spiral web weaving and radial crimson-gold energy shockwave |
-| <img src="backgrounds/4-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `4-rooftop-3d.jpg` | `3840x2160` + 20 fps Intro (597 KB) & Loop (914 KB) | **Animated:** 4K 3D CGI Classic Spider-Man shooting a 3D web from his wrist straight onto the screen, plus wind-rippling rooftop webs and drifting embers |
+| <img src="backgrounds/1-rooftop-3d.jpg" width="260" alt="Rooftop 3D" /> | `1-rooftop-3d.jpg` | `3840x2160` + 20 fps Intro (597 KB) & Loop (914 KB) | **Default (Animated):** 4K 3D CGI Classic Spider-Man shooting a 3D web from his wrist straight onto the screen, plus wind-rippling rooftop webs and drifting embers |
+| <img src="backgrounds/2-spider-man-live.jpg" width="260" alt="Spider-Man Live 3D" /> | `2-spider-man-live.jpg` | `1920x1080` + 20 fps Intro (454 KB) & Loop (1.1 MB) | **Animated:** 3D Spider-Man with glowing cyan eyes, continuous motion, and drifting embers |
+| <img src="backgrounds/3-crimson-rain-3d.jpg" width="260" alt="Crimson Rain 3D" /> | `3-crimson-rain-3d.jpg` | `1920x1080` + 20 fps Intro (461 KB) & Loop (945 KB) | **Animated:** Dark-and-light backlit crimson 3D Spider-Man in rain with red lightning flashes |
+| <img src="backgrounds/4-emblem-3d-light.jpg" width="260" alt="Emblem 3D Light" /> | `4-emblem-3d-light.jpg` | `2560x1440` + 20 fps Intro (555 KB) & Loop (933 KB) | **Animated:** Sculpted 3D metallic crimson spider emblem with behind-the-emblem spiral web weaving and radial crimson-gold energy shockwave |
 
 ---
 
@@ -125,19 +125,19 @@ When the theme starts or boots, Omarchy automatically plays the matching **start
 omarchy-spider-verse-theme/
 ├── backgrounds/
 │   ├── intros/
-│   │   ├── 1-spider-man-live.mp4
-│   │   ├── 2-crimson-rain-3d.mp4
-│   │   ├── 3-emblem-3d-light.mp4
-│   │   └── 4-rooftop-3d.mp4
+│   │   ├── 1-rooftop-3d.mp4
+│   │   ├── 2-spider-man-live.mp4
+│   │   ├── 3-crimson-rain-3d.mp4
+│   │   └── 4-emblem-3d-light.mp4
 │   ├── loops/
-│   │   ├── 1-spider-man-live.mp4
-│   │   ├── 2-crimson-rain-3d.mp4
-│   │   ├── 3-emblem-3d-light.mp4
-│   │   └── 4-rooftop-3d.mp4
-│   ├── 1-spider-man-live.jpg
-│   ├── 2-crimson-rain-3d.jpg
-│   ├── 3-emblem-3d-light.jpg
-│   └── 4-rooftop-3d.jpg
+│   │   ├── 1-rooftop-3d.mp4
+│   │   ├── 2-spider-man-live.mp4
+│   │   ├── 3-crimson-rain-3d.mp4
+│   │   └── 4-emblem-3d-light.mp4
+│   ├── 1-rooftop-3d.jpg
+│   ├── 2-spider-man-live.jpg
+│   ├── 3-crimson-rain-3d.jpg
+│   └── 4-emblem-3d-light.jpg
 ├── colors.toml
 ├── preview.png
 └── README.md
