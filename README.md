@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/Mode-Dark-0d111a?style=for-the-badge" alt="Dark Mode" />
   <img src="https://img.shields.io/badge/Contrast-WCAG%20AAA-3cd18a?style=for-the-badge" alt="WCAG AAA Contrast" />
   <img src="https://img.shields.io/badge/Wallpapers-4%20Animated%20(Intros%20%2B%20Loops)-4d94ff?style=for-the-badge" alt="4 Battery-Friendly Animated Wallpapers" />
+  <a href="https://github.com/yared2124/omarchy-spider-verse-theme/stargazers"><img src="https://img.shields.io/github/stars/yared2124/omarchy-spider-verse-theme?style=for-the-badge&color=f5c451" alt="GitHub Stars" /></a>
 </p>
 
 A high-contrast, dark-and-light **3D Spider-Man** theme crafted for [Omarchy](https://omarchy.org). Built around deep midnight-slate shadows, crisp moonlit typography, bold Spider-Man crimson accents, electric cobalt blues, and a curated collection of 3D wallpapers.
@@ -161,6 +162,12 @@ Want to tweak colors or test your own wallpapers?
    ```bash
    omarchy theme set "Spider Verse"
    ```
+
+---
+
+## Show Your Support
+
+If you enjoy **Omarchy Spider Verse Theme**, please consider giving this repository a **Star** ⭐ on GitHub — it helps more Omarchy users discover the theme!
 
 ---
 
